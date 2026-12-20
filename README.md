@@ -24,7 +24,7 @@
 ![Department Detail Portrait](screenshots/detail_portrait.png)
 
 ### Department Detail (Landscape)
-![Department Detail Landscape](screenshots/detail_landscape.png)
+![Department Detail Landscape](screenshots/landscape.png)
 
 ### Contact & Notification
 ![Contact and Notification](screenshots/contact_notification.png)
