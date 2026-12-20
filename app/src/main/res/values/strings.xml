@@ -1,3 +1,106 @@
 <resources>
     <string name="app_name">CampusConnect</string>
+
+    <!-- Bottom navigation -->
+    <string name="tab_home">Home</string>
+    <string name="tab_departments">Departments</string>
+    <string name="tab_contact">Contact</string>
+
+    <!-- Options menu -->
+    <string name="menu_about">About</string>
+    <string name="menu_share">Share App</string>
+    <string name="menu_exit">Exit</string>
+    <string name="app_version">Version 1.0</string>
+    <string name="developer_name">Amna Aman (24-335)</string>
+    <string name="share_app_text">Check out CampusConnect — the pocket directory and helpline app for our college!</string>
+    <string name="exit_dialog_title">Exit App</string>
+    <string name="exit_dialog_message">Are you sure you want to exit CampusConnect?</string>
+
+    <!-- Home screen -->
+    <string name="home_welcome">Welcome to CampusConnect</string>
+    <string name="home_about">A pocket guide for students, parents, and visitors to browse departments, view office details, and reach key campus helplines in one tap.</string>
+    <string name="btn_call_admissions">Call Admission Office</string>
+    <string name="btn_visit_website">Visit College Website</string>
+    <string name="btn_notice_board">Notice Board</string>
+    <string name="notice_title">Campus Notice Board</string>
+    <string name="notice_message">Admissions for Spring 2027 are open</string>
+    <string name="college_phone">0519290001</string>
+    <string name="college_website">https://www.hec.gov.pk</string>
+
+    <!-- Detail & Contact screens -->
+    <string name="btn_call_department">Call Department</string>
+    <string name="btn_department_webpage">Department Web Page</string>
+    <string name="contact_address">Kashmir Road, Rawalpindi</string>
+    <string name="contact_email">info@campusconnect.edu.pk</string>
+    <string name="contact_timings">Mon–Fri, 8:00 AM – 3:00 PM</string>
+    <string name="label_hod">HOD:</string>
+    <string name="label_room">Room / Block:</string>
+    <string name="label_phone">Phone:</string>
+    <string name="label_programs">Programmes:</string>
+    <string name="toast_permission_denied">Notification permission is needed to show notices.</string>
+    <string name="toast_invalid_url">No valid web page available.</string>
+
+    <!-- Departments (6 items) -->
+    <string-array name="dept_names">
+        <item>Computer Science</item>
+        <item>English</item>
+        <item>Mathematics</item>
+        <item>Physics</item>
+        <item>Economics</item>
+        <item>Islamic Studies</item>
+    </string-array>
+
+    <string-array name="dept_hods">
+        <item>Dr. Tariq Mahmood</item>
+        <item>Prof. Nadia Farooq</item>
+        <item>Dr. Salman Raza</item>
+        <item>Dr. Ayesha Siddiqui</item>
+        <item>Prof. Kamran Qureshi</item>
+        <item>Dr. Zubair Ahmad</item>
+    </string-array>
+
+    <string-array name="dept_rooms">
+        <item>Room CS-102, IT Block</item>
+        <item>Room ENG-204, Arts Block</item>
+        <item>Room MTH-108, Science Block</item>
+        <item>Room PHY-301, Science Block</item>
+        <item>Room ECO-112, Social Sciences Block</item>
+        <item>Room ISL-201, Humanities Block</item>
+    </string-array>
+
+    <string-array name="dept_phones">
+        <item>0519290101</item>
+        <item>0519290102</item>
+        <item>0519290103</item>
+        <item>0519290104</item>
+        <item>0519290105</item>
+        <item>0519290106</item>
+    </string-array>
+
+    <string-array name="dept_programs">
+        <item>BSCS, BS Software Engineering</item>
+        <item>BS English Literature, BS Linguistics</item>
+        <item>BS Mathematics, MSc Mathematics</item>
+        <item>BS Physics, BS Applied Physics</item>
+        <item>BS Economics, BS Finance</item>
+        <item>BS Islamic Studies, Certificate Courses</item>
+    </string-array>
+
+    <string-array name="dept_descriptions">
+        <item>Focuses on algorithms, software engineering, databases, and mobile computing with hands-on labs.</item>
+        <item>Develops academic writing, literature analysis, rhetoric, and effective communication skills.</item>
+        <item>Covers calculus, linear algebra, probability, and analytical problem-solving for STEM fields.</item>
+        <item>Explores mechanics, electromagnetism, optics, and experimental laboratory research.</item>
+        <item>Examines microeconomics, macroeconomics, public policy, and quantitative data analysis.</item>
+        <item>Provides scholarly study of Quranic sciences, ethics, history, and comparative thought.</item>
+    </string-array>
+
+    <string-array name="dept_urls">
+        <item>https://www.hec.gov.pk</item>
+        <item>https://www.hec.gov.pk</item>
+        <item>https://www.hec.gov.pk</item>
+        <item>https://www.hec.gov.pk</item>
+        <item>https://www.hec.gov.pk</item>
+        <item>https://www.hec.gov.pk</item>
+    </string-array>
 </resources>
